@@ -5,9 +5,9 @@ const SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icons/app-192.png',
-  './icons/app-512.png',
-  './icons/apple-touch-icon.png'
+  './icons/app.svg',
+  './icons/app.svg',
+  './icons/app.svg'
 ];
 
 self.addEventListener('install', event => {
